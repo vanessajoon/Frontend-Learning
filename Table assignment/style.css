@@ -1,0 +1,104 @@
+*, *::before, *::after{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: black;
+   
+}
+.container{
+    display: grid;
+    margin-left: 10px;
+}
+.div1{
+    background-color: red;
+    height: 48vh;
+    width: 230px;
+    margin-top: 7px;
+    
+}
+.div2{
+    background-color: white;
+    height: 48vh;
+    width: 230px;
+   
+}
+.container2{
+    display: flex;
+   
+}
+
+.div3{
+    background-color: rgb(17, 189, 189);
+    height: 25vh;
+    width: 85vh;
+    margin-top: 8px;  
+     margin-left: 10px;
+}
+.div4{
+    background-color: rgb(169, 149, 37);
+    height: 25vh;
+    width: 93vh;
+    margin-top: 8px;  
+    margin-left: 10px;
+}
+.container3{
+    display: flex;
+}
+.div5{
+    background-color: rgb(169, 149, 37);
+    height: 39vh;
+    width: 52vh;
+    margin-left: 10px;
+    margin-top: 10px;
+    display: flex;
+   
+}
+.div6{
+    background-color: white;
+    height: 39vh;
+    width: 74vh;
+    margin-left: 10px;
+    margin-top: 10px;
+    display: flex;
+   
+}
+.div7{
+    background-color: red;
+    height: 70.5vh;
+    width: 50vh;
+    margin-left: 10px;
+    margin-top: 10px;
+   
+}
+
+.flexes{
+    display: flex;
+}
+
+.div8{
+    background-color: red;
+    height: 30vh;
+    width: 76vh;
+    margin-left: 10px;
+    margin-top: 10px;
+   
+}
+.container4{
+    display: flex;
+}
+.div9{
+    background-color: rgb(17, 189, 189);
+    height: 30vh;
+    width: 50vh;
+    margin-left: 10px;
+    margin-top: 10px;
+   
+   
+}

@@ -1,0 +1,19 @@
+.overflow{
+    height: 200;
+    width: 150;
+    background-color: aqua;
+    /* overflow: auto; */
+    overflow-y: hidden;
+}
+.div1{
+    height: 250;
+    width: 250;
+    background-color: blueviolet;
+    margin-bottom: 10px;
+}
+.div2{
+    height: 250;
+    width: 250;
+    background-color: blueviolet;
+    float: right;
+}

@@ -1,0 +1,158 @@
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+.promo{
+    height: 30px;
+    background-color: rgb(3, 74, 3);
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+     /* position: absolute; */
+    /* position:static ; */
+    
+}
+.promo a{
+    color: white;
+}
+.promo a:hover{
+    color: lightblue;
+}
+.promo-text{
+    color: white;
+    font-size: 11px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.branch{
+    height: 60px;
+    background-color: rgb(232, 232, 232);
+    display: flex;
+    padding-left: 40px;
+    align-items: center;
+    position: relative;
+}
+.branch input{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.bran{
+    margin-left: 30%;
+}
+.bran h1{
+    color: rgb(3, 74, 3);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+.bra{
+    font-size: 14px;
+}
+.headerbutton{
+    margin-right: 0px;
+    margin-left: 35%;
+    
+}
+.headerbutton button{
+    padding: 7px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(3, 74, 3);
+    color: white;
+    font-size: 11px;
+}
+.basketicon{
+    margin-left: 10px;
+}
+
+.nav{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    height: 45px;
+    background-color: white;
+}
+.nav li a{
+    color: black;
+    font-size: 14px;
+    text-decoration: none;
+    font-family:'Times New Roman', Times, serif;
+    
+}
+.hero{
+    height: 98vh;
+    background-color: antiquewhite;
+    background-image: url(/3395620.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    
+}
+.herotext{
+   /* width: 260px; */
+   padding-top: 120px;
+   padding-left: 60px;
+   
+   
+}
+.herotext h1{
+    color: white;
+    font-size: 35px;
+    font-weight: bolder;
+    font-family: 'Courier New', Courier, monospace;
+}
+.herop{
+    font-size: 14px;
+    
+    color: white;
+
+}
+.herotext button{
+    margin: 15px 0px 15px 0px;
+    padding: 12px 45px;
+    background-color: white;
+    border: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.ppp{
+    font-size: 13px;
+    color: white;
+}
+.ppp a{
+    color: white;
+}
+.banner{
+    height: 35vh;
+    background-color: #314438;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.banner h5{
+    color: white;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 14px;
+}
+.banner p{
+    padding-top: 20px;
+    color: white;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+}
+.banner ul {
+    padding-top: 30px;
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    color: white;
+}
+.banner ul li{
+    font-size: 30px;
+}

@@ -1,0 +1,11 @@
+body{
+    text-align: center;
+}
+.RollButton{
+    font-size: 3em;
+    padding: 10px 25px;
+    border-radius: 5px;
+}
+.myLabel{
+    font-size: 2em;
+}

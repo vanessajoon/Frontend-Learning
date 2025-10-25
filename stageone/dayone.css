@@ -1,0 +1,108 @@
+*{
+    
+  
+    margin: 0;
+}
+html, body{
+    height: 100%;
+}
+body{
+    background-image: url("../stageone/r.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+}
+.page{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.big{
+    height: 510px;
+    width: 900px;
+    background: rgba(0, 255, 0, 0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(0, 255, 0, 0.4);
+    /* background:linear-gradient(135deg, #000000, #00ff00) ; */
+}
+  
+@keyframes pulse{
+    0% {box-shadow: 0 0 10px #00ff00;}
+    50% {box-shadow: 0 0 30px #00ff00;}
+    100% {box-shadow: 0 0 10px #00ff00;}
+}
+.image{
+    margin-top: 30px;
+    margin-left: 41%;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00ff00;
+    box-shadow: 0 0 20px #00ff00, 0 0 40px #00ff00;
+    object-position: center;
+    animation: pulse 2s infinite;
+}
+.username{
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+    color: white;
+}
+p{
+    color: white;
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+    white-space: normal;
+    word-wrap: break-word;
+    text-align: justify;
+    padding-top: 30px;
+}
+.button{
+    margin-left: 41%;
+    margin-top: 25px;
+    display: inline-block;
+    padding: 10px 20px;
+    background: #00ff00;
+    color: black;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3 ease;
+}
+.button:hover{
+    background: black;
+    color: #00ff00;
+    box-shadow: 0 0 10px #00ff00;
+}
+.pictures{
+   list-style: none;
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+   /* gap: 15px; */
+   max-width: 1000px;
+   /* padding-left: 10px; */
+   
+}
+.pictures li img{
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #00ff00;
+    transition: transform 0.3 ease;
+    margin-top: 30px;
+}
+.pictures li img:hover{
+    transform: scale(1.05);
+   
+
+}
+.icon{
+    border-radius: 50px;
+    margin-right: 20px;
+}
